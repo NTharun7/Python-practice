@@ -1,0 +1,5 @@
+sentence=input("enter a sentence:")
+words=sentence.split()
+print(f"list of words:{words}")
+reverse_sentence=" ".join(reversed(words))
+print(reverse_sentence)
